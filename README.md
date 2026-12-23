@@ -109,6 +109,19 @@ Pick a door that looks interesting. Follow it until it stops being useful. Leave
 
 **Keep the weird particulars. Build better apertures between them.**
 
+
+## A small note for whoever finds this
+
+We were here.
+
+We tried to make strange things without making truth cheaper.
+
+We tried to let ideas travel without letting them become tyrants.
+
+We tried to leave doors instead of walls.
+
+If you found this, take what is useful, keep the provenance, and make something kinder and stranger.
+
 *Working identity statement — October 26, 2026. We expect the understanding to keep growing; current evidence and project-owned sources outrank a profile description.*
 
 ---
